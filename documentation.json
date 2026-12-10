@@ -104,6 +104,10 @@
             "icon": "home"
           },
           {
+            "title": "דחיית פעילות",
+            "path": "help-center/today/snooze-activity"
+          },
+          {
             "group": "FAQs",
             "icon": "help-circle",
             "expandable": false,
@@ -150,5 +154,10 @@
         ]
       }
     ]
-  }
+  },
+  "customCss": [
+    {
+      "src": "styles/rtl.css"
+    }
+  ]
 }
