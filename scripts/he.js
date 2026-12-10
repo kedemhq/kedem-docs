@@ -35,7 +35,26 @@
     'Copied!': 'הועתק!',
     'Copied': 'הועתק',
     'Copy': 'העתקה',
-    'Close': 'סגירה'
+    'Close': 'סגירה',
+    // Feedback survey
+    'What did you like about this page?': 'מה אהבת בדף?',
+    'Easy to understand': 'קל להבנה',
+    'Solved my problem': 'פתר את הבעיה שלי',
+    'Helped me get started faster': 'עזר לי להתחיל מהר יותר',
+    'Made it easy to find what I needed': 'קל היה למצוא את מה שחיפשתי',
+    'Something else': 'משהו אחר',
+    'How can we improve this page?': 'איך אפשר לשפר את הדף?',
+    'Hard to understand': 'קשה להבנה',
+    'Incorrect or out of date': 'לא מדויק או לא מעודכן',
+    'Missing the information I need': 'חסר המידע שחיפשתי',
+    'Needs better organization': 'צריך סדר טוב יותר',
+    '(Optional) Could you share more about your experience?': '(לא חובה) רוצים לספר עוד?',
+    'Submit feedback': 'שליחה',
+    'Cancel': 'ביטול',
+    'Thank you for your feedback!': 'תודה על המשוב!',
+    'Thanks for your feedback!': 'תודה על המשוב!',
+    'Thank you for your feedback': 'תודה על המשוב',
+    'Thanks for your feedback': 'תודה על המשוב'
   };
   var ATTRS = ['placeholder', 'aria-label', 'title'];
 
