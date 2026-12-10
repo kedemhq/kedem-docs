@@ -360,5 +360,7 @@
   "seo": {
     "language": "he",
     "siteName": "קדם – מרכז העזרה"
-  }
+  },
+  "logo-light": "https://blob-cdn.documentation.ai/org-254e111e-358c-44c7-920e-7e9f9014c204/doc-ad5e6465-5e3f-4361-8cc5-b5d49410ff06/1796901706606-408eo3k254s-kedem-logo.svg?rasterize-bypass=true",
+  "logo-dark": "https://blob-cdn.documentation.ai/org-254e111e-358c-44c7-920e-7e9f9014c204/doc-ad5e6465-5e3f-4361-8cc5-b5d49410ff06/1796901706606-408eo3k254s-kedem-logo.svg?rasterize-bypass=true"
 }
