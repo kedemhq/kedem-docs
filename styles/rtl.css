@@ -1,5 +1,12 @@
-/* Kedem help is Hebrew-first: flip the whole site to right-to-left. */
+/* Kedem help is Hebrew-first: the whole site reads right-to-left,
+   in the same Hebrew UI font the app uses. */
+@import url('https://fonts.googleapis.com/css2?family=Noto+Sans+Hebrew:wght@400;500;600;700&display=swap');
+
 html, body { direction: rtl; }
+
+body, h1, h2, h3, h4, h5, h6, nav, input, button, table {
+  font-family: 'Noto Sans Hebrew', -apple-system, BlinkMacSystemFont, system-ui, sans-serif;
+}
 
 /* Code, URLs and inline code stay left-to-right. */
 pre, code, kbd, samp { direction: ltr; text-align: left; unicode-bidi: isolate; }
