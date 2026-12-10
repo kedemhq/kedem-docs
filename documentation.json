@@ -443,5 +443,10 @@
   "feedback": {
     "reactions": true,
     "survey": true
+  },
+  "integrations": {
+    "posthog": {
+      "apiKey": "phc_sEjDo8WVoekFAAQRZZjXWwsGJyW8VAuDnMXgVbQfwKJX"
+    }
   }
 }
