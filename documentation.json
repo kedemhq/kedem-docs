@@ -1,153 +1,338 @@
 {
-  "name": "Starter Kit",
+  "name": "Kedem",
   "colors": {
     "light": {
-      "brand": "#F97316"
+      "brand": "#9A5F34",
+      "heading": "#211B17",
+      "text": "#211B17"
     },
     "dark": {
-      "brand": "#FDBA74"
+      "brand": "#D9A47A",
+      "heading": "#F3EEE8",
+      "text": "#F3EEE8"
     }
   },
   "navigation": {
     "tabs": [
       {
-        "tab": "Documentation",
-        "icon": "book",
+        "tab": "היום",
+        "icon": "sun",
         "groups": [
           {
-            "group": "Start Here",
+            "group": "מתחילים",
             "icon": "rocket",
             "pages": [
               {
-                "title": "Introduction",
-                "path": "introduction",
+                "title": "ברוכים הבאים לקדם",
+                "path": "today/welcome",
                 "icon": "home"
               },
               {
-                "title": "Quickstart",
-                "path": "quickstart",
-                "icon": "zap"
-              },
-              {
-                "title": "Components",
-                "path": "components",
-                "icon": "code"
+                "title": "הגדרה ראשונית",
+                "path": "today/getting-started",
+                "icon": "sparkles"
               }
             ]
           },
           {
-            "group": "Components",
-            "icon": "layers",
+            "group": "מסך היום",
+            "icon": "sun",
             "pages": [
               {
-                "title": "Images",
-                "path": "components/images",
-                "icon": "image"
+                "title": "מסך היום",
+                "path": "today/today-screen",
+                "icon": "layout-list"
               },
               {
-                "title": "Cards",
-                "path": "components/cards",
-                "icon": "square"
+                "title": "סימון פעילות כהושלמה",
+                "path": "today/completing-activities",
+                "icon": "check"
               },
               {
-                "title": "Code",
-                "path": "components/code",
-                "icon": "code"
+                "title": "דחיית פעילות",
+                "path": "today/snooze-activity",
+                "icon": "alarm-clock-plus"
               },
               {
-                "title": "Callouts",
-                "path": "components/callouts",
-                "icon": "message-square"
+                "title": "תזכורות לפעילויות",
+                "path": "today/reminders",
+                "icon": "bell"
               },
               {
-                "title": "Steps",
-                "path": "components/steps",
-                "icon": "list-ordered"
+                "title": "הצעות יומיות",
+                "path": "today/daily-suggestions",
+                "icon": "lightbulb"
+              }
+            ]
+          },
+          {
+            "group": "זמנים ומיקום",
+            "icon": "map-pin",
+            "pages": [
+              {
+                "title": "זמני היום ופס היום",
+                "path": "today/zmanim",
+                "icon": "clock"
               },
               {
-                "title": "Tabs",
-                "path": "components/tabs",
-                "icon": "columns"
+                "title": "מיקום וזמני היום",
+                "path": "today/location",
+                "icon": "map-pin"
+              },
+              {
+                "title": "מצב שבת ויום כיפור",
+                "path": "today/shabbat-mode",
+                "icon": "flame"
+              },
+              {
+                "title": "מצפן כיוון התפילה",
+                "path": "today/prayer-compass",
+                "icon": "compass"
               }
             ]
           }
         ]
       },
       {
-        "tab": "API Reference",
-        "icon": "code",
+        "tab": "תנ״ך",
+        "icon": "book-open",
         "groups": [
           {
-            "group": "Overview",
-            "icon": "file-text",
-            "pages": [
-              {
-                "title": "Authentication",
-                "path": "authentication",
-                "icon": "lock"
-              }
-            ]
-          },
-          {
-            "group": "Sample Endpoints",
-            "openapi": "openapi.yaml"
-          }
-        ]
-      },
-      {
-        "tab": "Help Center",
-        "icon": "help-circle",
-        "pages": [
-          {
-            "title": "Help Center",
-            "path": "help-center",
-            "icon": "home"
-          },
-          {
-            "title": "דחיית פעילות",
-            "path": "help-center/today/snooze-activity"
-          },
-          {
-            "group": "FAQs",
-            "icon": "help-circle",
-            "expandable": false,
-            "pages": [
-              {
-                "title": "Documentation Source",
-                "path": "help-center/faq/getting-started"
-              }
-            ]
-          },
-          {
-            "group": "Troubleshooting",
-            "icon": "alert-triangle",
-            "expandable": false,
-            "pages": [
-              {
-                "title": "Page Missing in Sidebar",
-                "path": "help-center/troubleshooting/install-error"
-              }
-            ]
-          },
-          {
-            "group": "Guides",
+            "group": "קריאה",
             "icon": "book-open",
-            "expandable": false,
             "pages": [
               {
-                "title": "Create Your First Page",
-                "path": "help-center/guides/setup-project"
+                "title": "קריאה בתנ״ך",
+                "path": "tanakh/overview",
+                "icon": "book-open"
+              },
+              {
+                "title": "מעבר לפרק או לפסוק",
+                "path": "tanakh/navigate",
+                "icon": "list-tree"
+              },
+              {
+                "title": "חיפוש",
+                "path": "tanakh/search",
+                "icon": "search"
+              },
+              {
+                "title": "פרשת השבוע",
+                "path": "tanakh/parasha",
+                "icon": "scroll-text"
+              }
+            ]
+          },
+          {
+            "group": "כלים בקורא",
+            "icon": "wrench",
+            "pages": [
+              {
+                "title": "פעולות על פסוק ופירושים",
+                "path": "tanakh/verse-actions",
+                "icon": "lightbulb"
+              },
+              {
+                "title": "הגדרות קריאה",
+                "path": "tanakh/reading-settings",
+                "icon": "type"
+              },
+              {
+                "title": "קריאה מודרכת",
+                "path": "tanakh/guided-reading",
+                "icon": "play"
+              },
+              {
+                "title": "שמורים",
+                "path": "tanakh/saved",
+                "icon": "bookmark"
               }
             ]
           }
         ]
       },
       {
-        "tab": "Changelog",
-        "icon": "clock",
+        "tab": "תהילים",
+        "icon": "heart",
+        "groups": [
+          {
+            "group": "תהילים",
+            "icon": "heart",
+            "pages": [
+              {
+                "title": "תהילים בקדם",
+                "path": "tehillim/overview",
+                "icon": "heart"
+              },
+              {
+                "title": "המחזור שלי",
+                "path": "tehillim/my-cycle",
+                "icon": "repeat"
+              },
+              {
+                "title": "תהילים לפי מטרה",
+                "path": "tehillim/by-purpose",
+                "icon": "target"
+              },
+              {
+                "title": "קריאה לפי שם",
+                "path": "tehillim/by-name",
+                "icon": "signature"
+              }
+            ]
+          },
+          {
+            "group": "קריאה משותפת",
+            "icon": "users",
+            "pages": [
+              {
+                "title": "יצירת קריאה משותפת",
+                "path": "tehillim/group-reading",
+                "icon": "users"
+              },
+              {
+                "title": "הצטרפות לקריאה משותפת",
+                "path": "tehillim/join-group",
+                "icon": "user-plus"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "tab": "שאל",
+        "icon": "message-circle",
+        "groups": [
+          {
+            "group": "יהודה",
+            "icon": "message-circle",
+            "pages": [
+              {
+                "title": "הכירו את יהודה",
+                "path": "ask/judah",
+                "icon": "sparkles"
+              },
+              {
+                "title": "לשאול את יהודה",
+                "path": "ask/asking",
+                "icon": "message-circle"
+              },
+              {
+                "title": "חידון תנ״ך",
+                "path": "ask/quiz",
+                "icon": "graduation-cap"
+              },
+              {
+                "title": "שיחות קודמות",
+                "path": "ask/history",
+                "icon": "history"
+              },
+              {
+                "title": "קרדיטים",
+                "path": "ask/credits",
+                "icon": "coins"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "tab": "ספריה",
+        "icon": "library",
+        "groups": [
+          {
+            "group": "ספריה",
+            "icon": "library",
+            "pages": [
+              {
+                "title": "הספריה",
+                "path": "library/overview",
+                "icon": "library"
+              },
+              {
+                "title": "קריאת תפילה",
+                "path": "library/reader",
+                "icon": "book-open-text"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "tab": "חשבון והגדרות",
+        "icon": "user-cog",
+        "groups": [
+          {
+            "group": "חשבון",
+            "icon": "user",
+            "pages": [
+              {
+                "title": "התחברות והרשמה",
+                "path": "account/sign-in",
+                "icon": "log-in"
+              },
+              {
+                "title": "הזמנת חברים",
+                "path": "account/invite-friends",
+                "icon": "user-plus"
+              },
+              {
+                "title": "הורדת המידע ומחיקת החשבון",
+                "path": "account/delete-account",
+                "icon": "trash-2"
+              }
+            ]
+          },
+          {
+            "group": "הגדרות",
+            "icon": "settings",
+            "pages": [
+              {
+                "title": "פרופיל והגדרות",
+                "path": "account/settings",
+                "icon": "settings"
+              },
+              {
+                "title": "נוסח ועומק התוכן",
+                "path": "account/content-depth",
+                "icon": "layers"
+              },
+              {
+                "title": "הגדרות קריאה, נוסח אישי ומראה",
+                "path": "account/reading-settings",
+                "icon": "type"
+              }
+            ]
+          },
+          {
+            "group": "עוד",
+            "icon": "plus",
+            "pages": [
+              {
+                "title": "הימים שלי",
+                "path": "account/my-days",
+                "icon": "calendar-days"
+              },
+              {
+                "title": "רדיו קדם",
+                "path": "account/radio",
+                "icon": "radio"
+              },
+              {
+                "title": "שימוש בלי חיבור לאינטרנט",
+                "path": "account/offline",
+                "icon": "wifi-off"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "tab": "מה השתנה?",
+        "icon": "sparkles",
         "pages": [
           {
-            "title": "Changelog",
+            "title": "מה השתנה?",
             "path": "changelog",
             "icon": "history"
           }
@@ -158,6 +343,41 @@
   "customCss": [
     {
       "src": "styles/rtl.css"
+    }
+  ],
+  "background": {
+    "color": {
+      "light": "#FBF8F4",
+      "dark": "#141110"
+    }
+  },
+  "appearance": {
+    "default": "system"
+  },
+  "logo": "https://blob-cdn.documentation.ai/org-254e111e-358c-44c7-920e-7e9f9014c204/doc-ad5e6465-5e3f-4361-8cc5-b5d49410ff06/1796901706606-408eo3k254s-kedem-logo.svg?rasterize-bypass=true",
+  "favicon": "https://blob-cdn.documentation.ai/org-254e111e-358c-44c7-920e-7e9f9014c204/doc-ad5e6465-5e3f-4361-8cc5-b5d49410ff06/1796901706606-408eo3k254s-kedem-logo.svg?rasterize-bypass=true",
+  "initialRoute": "today/welcome",
+  "seo": {
+    "language": "he",
+    "siteName": "קדם – מרכז העזרה"
+  },
+  "logo-light": "https://blob-cdn.documentation.ai/org-254e111e-358c-44c7-920e-7e9f9014c204/doc-ad5e6465-5e3f-4361-8cc5-b5d49410ff06/1796901706606-408eo3k254s-kedem-logo.svg?rasterize-bypass=true",
+  "logo-dark": "https://blob-cdn.documentation.ai/org-254e111e-358c-44c7-920e-7e9f9014c204/doc-ad5e6465-5e3f-4361-8cc5-b5d49410ff06/1796901706606-408eo3k254s-kedem-logo.svg?rasterize-bypass=true",
+  "redirects": [
+    {
+      "source": "/help-center/today/snooze-activity",
+      "destination": "/today/snooze-activity",
+      "statusCode": 301
+    },
+    {
+      "source": "/introduction",
+      "destination": "/today/welcome",
+      "statusCode": 301
+    }
+  ],
+  "scripts": [
+    {
+      "src": "scripts/he.js"
     }
   ]
 }
