@@ -60,7 +60,7 @@
   function run() {
     if (queued) return;
     queued = true;
-    requestAnimationFrame(function () { queued = false; fix(document.body); });
+    setTimeout(function () { queued = false; fix(document.body); }, 0);
   }
 
   function start() {
