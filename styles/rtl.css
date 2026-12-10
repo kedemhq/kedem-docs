@@ -1,0 +1,5 @@
+/* Kedem help is Hebrew-first: flip the whole site to right-to-left. */
+html, body { direction: rtl; }
+
+/* Code, URLs and inline code stay left-to-right. */
+pre, code, kbd, samp { direction: ltr; text-align: left; unicode-bidi: isolate; }
