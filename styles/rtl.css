@@ -1,12 +1,22 @@
-/* Kedem help is Hebrew-first: the whole site reads right-to-left,
-   in the same Hebrew UI font the app uses. */
 @import url('https://fonts.googleapis.com/css2?family=Noto+Sans+Hebrew:wght@400;500;600;700&display=swap');
-
 html, body { direction: rtl; }
-
 body, h1, h2, h3, h4, h5, h6, nav, input, button, table {
   font-family: 'Noto Sans Hebrew', -apple-system, BlinkMacSystemFont, system-ui, sans-serif;
 }
-
-/* Code, URLs and inline code stay left-to-right. */
 pre, code, kbd, samp { direction: ltr; text-align: left; unicode-bidi: isolate; }
+
+/* Previous / Next arrows point the reading direction */
+a.group svg.lucide-chevron-left,
+a.group svg.lucide-chevron-right { transform: scaleX(-1); }
+
+/* "On this page" list: right-aligned */
+.dai-toc-item {
+  text-align: right !important;
+  padding-left: 0 !important;
+  padding-right: 24px !important;
+}
+.dai-toc-item, .dai-toc-item + * { direction: rtl; }
+div:has(> div > .dai-toc-item) { text-align: right; }
+
+/* Accordion titles */
+[data-component="Expandable"] > button { text-align: right; }

@@ -374,5 +374,10 @@
       "destination": "/today/welcome",
       "statusCode": 301
     }
+  ],
+  "scripts": [
+    {
+      "src": "scripts/he.js"
+    }
   ]
 }
