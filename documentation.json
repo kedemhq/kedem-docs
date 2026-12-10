@@ -359,7 +359,12 @@
   "initialRoute": "today/welcome",
   "seo": {
     "language": "he",
-    "siteName": "קדם – מרכז העזרה"
+    "siteName": "קדם – מרכז העזרה",
+    "siteUrl": "https://help.kedemapp.com",
+    "defaultDescription": "מדריכים ותשובות לשימוש בקדם – היום, תנ״ך, תהילים, יהודה והספריה.",
+    "defaultImage": "https://blob-cdn.documentation.ai/org-254e111e-358c-44c7-920e-7e9f9014c204/doc-ad5e6465-5e3f-4361-8cc5-b5d49410ff06/1796915281798-qy2uhevyup7-kedem-og.png",
+    "llms-txt:enabled": true,
+    "llms-full-txt:enabled": true
   },
   "logo-light": "https://blob-cdn.documentation.ai/org-254e111e-358c-44c7-920e-7e9f9014c204/doc-ad5e6465-5e3f-4361-8cc5-b5d49410ff06/1796901706606-408eo3k254s-kedem-logo.svg?rasterize-bypass=true",
   "logo-dark": "https://blob-cdn.documentation.ai/org-254e111e-358c-44c7-920e-7e9f9014c204/doc-ad5e6465-5e3f-4361-8cc5-b5d49410ff06/1796901706606-408eo3k254s-kedem-logo.svg?rasterize-bypass=true",
@@ -383,6 +388,60 @@
   "ai": {
     "page-actions": [
       "copy"
+    ],
+    "ai-assistant:starter-questions": [
+      "איך דוחים פעילות?",
+      "איך מצטרפים לקריאה משותפת בתהילים?",
+      "מה זה קרדיטים?"
     ]
+  },
+  "navbar": {
+    "actions": {
+      "links": [
+        {
+          "title": "אתר קדם",
+          "link": "https://kedemapp.com"
+        }
+      ],
+      "primary": {
+        "title": "פתיחת קדם",
+        "link": "https://my.kedemapp.com"
+      }
+    }
+  },
+  "footer": {
+    "links": [
+      {
+        "header": "קדם",
+        "items": [
+          {
+            "label": "אתר קדם",
+            "href": "https://kedemapp.com"
+          },
+          {
+            "label": "פתיחת קדם",
+            "href": "https://my.kedemapp.com"
+          }
+        ]
+      },
+      {
+        "header": "משפטי",
+        "items": [
+          {
+            "label": "תנאי השימוש",
+            "href": "https://kedemapp.com/legal/terms"
+          },
+          {
+            "label": "מדיניות הפרטיות",
+            "href": "https://kedemapp.com/legal/privacy"
+          }
+        ]
+      }
+    ],
+    "copyright": "© 2026 nRich. כל הזכויות שמורות."
+  },
+  "feedback": {
+    "reactions": true,
+    "survey": true
   }
 }
