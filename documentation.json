@@ -379,5 +379,10 @@
     {
       "src": "scripts/he.js"
     }
-  ]
+  ],
+  "ai": {
+    "page-actions": [
+      "copy"
+    ]
+  }
 }
