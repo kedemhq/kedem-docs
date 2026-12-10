@@ -345,17 +345,14 @@
       "src": "styles/rtl.css"
     }
   ],
-  "background": {
-    "color": {
-      "light": "#FBF8F4",
-      "dark": "#141110"
-    }
-  },
   "appearance": {
     "default": "system"
   },
   "logo": "https://blob-cdn.documentation.ai/org-254e111e-358c-44c7-920e-7e9f9014c204/doc-ad5e6465-5e3f-4361-8cc5-b5d49410ff06/1796901706606-408eo3k254s-kedem-logo.svg?rasterize-bypass=true",
-  "favicon": "https://blob-cdn.documentation.ai/org-254e111e-358c-44c7-920e-7e9f9014c204/doc-ad5e6465-5e3f-4361-8cc5-b5d49410ff06/1796901706606-408eo3k254s-kedem-logo.svg?rasterize-bypass=true",
+  "favicon": {
+    "light": "https://blob-cdn.documentation.ai/org-254e111e-358c-44c7-920e-7e9f9014c204/doc-ad5e6465-5e3f-4361-8cc5-b5d49410ff06/1796901706606-408eo3k254s-kedem-logo.svg?rasterize-bypass=true",
+    "dark": "https://blob-cdn.documentation.ai/org-254e111e-358c-44c7-920e-7e9f9014c204/doc-ad5e6465-5e3f-4361-8cc5-b5d49410ff06/1796901706606-408eo3k254s-kedem-logo.svg?rasterize-bypass=true"
+  },
   "initialRoute": "today/welcome",
   "seo": {
     "language": "he",
@@ -449,5 +446,12 @@
       "apiKey": "phc_sEjDo8WVoekFAAQRZZjXWwsGJyW8VAuDnMXgVbQfwKJX"
     }
   },
-  "description": "מדריכים ותשובות לשימוש בקדם - היום, תנ״ך, תהילים, יהודה, ספריה ועוד"
+  "description": "מדריכים ותשובות לשימוש בקדם - היום, תנ״ך, תהילים, יהודה, ספריה ועוד",
+  "background": {
+    "color": {
+      "light": "#FBF8F4",
+      "dark": "#141110"
+    },
+    "decoration": "gradient"
+  }
 }
