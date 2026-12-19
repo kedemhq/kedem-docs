@@ -20,3 +20,29 @@ div:has(> div > .dai-toc-item) { text-align: right; }
 
 /* Accordion titles */
 [data-component="Expandable"] > button { text-align: right; }
+
+/* Steps: connector line under the icon, on the right */
+.dai-step-connector { left: auto !important; right: 14px !important; translate: 50% 0 !important; transform: none !important; }
+[data-component="Step"] .dai-step-content :is(ol, ul) { padding-left: 0 !important; padding-right: 20px !important; }
+
+/* Table headings */
+[data-component="Table"] th { text-align: right !important; }
+
+/* Previous / Next: text beside its arrow, thin border */
+a.group:has(> svg.lucide-chevron-left, > svg.lucide-chevron-right) {
+  border: 1px solid color-mix(in srgb, currentColor 18%, transparent);
+  border-radius: 12px;
+  padding: 12px 14px;
+  transition: border-color .15s;
+}
+a.group:has(> svg.lucide-chevron-left, > svg.lucide-chevron-right):is(:hover, :focus-visible) { border-color: #B8794A; }
+a.group:has(> svg.lucide-chevron-left, > svg.lucide-chevron-right) > div { text-align: right; }
+@media (min-width: 768px) {
+  a.group:has(> svg.lucide-chevron-left) { width: fit-content; }
+}
+
+/* Header button opens a new tab: up-left arrow */
+a[href="https://my.kedemapp.com"] > svg.lucide-arrow-right { transform: rotate(-135deg); }
+
+/* Leave room so the floating AI bar does not cover the footer */
+.dai-page-main:has(.dai-ask-ai-bar) .dai-site-footer { padding-bottom: 112px; }

@@ -396,12 +396,12 @@
     "actions": {
       "links": [
         {
-          "title": "אתר קדם",
+          "title": "על קדם",
           "link": "https://kedemapp.com"
         }
       ],
       "primary": {
-        "title": "פתיחת קדם",
+        "title": "כניסה לקדם",
         "link": "https://my.kedemapp.com"
       }
     }
@@ -412,11 +412,11 @@
         "header": "קדם",
         "items": [
           {
-            "label": "אתר קדם",
+            "label": "על קדם",
             "href": "https://kedemapp.com"
           },
           {
-            "label": "פתיחת קדם",
+            "label": "כניסה לקדם",
             "href": "https://my.kedemapp.com"
           }
         ]
