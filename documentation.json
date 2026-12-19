@@ -433,6 +433,15 @@
             "href": "https://kedemapp.com/legal/privacy"
           }
         ]
+      },
+      {
+        "header": "צריכים עזרה?",
+        "items": [
+          {
+            "label": "contact@kedemapp.com",
+            "href": "mailto:contact@kedemapp.com"
+          }
+        ]
       }
     ],
     "copyright": "© 2026 nRich. כל הזכויות שמורות."
