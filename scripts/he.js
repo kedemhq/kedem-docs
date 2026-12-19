@@ -56,14 +56,33 @@
     'Thank you for your feedback': 'תודה על המשוב',
     'Thanks for your feedback': 'תודה על המשוב'
   };
+  // "3 weeks ago" -> "לפני 3 שבועות"
+  var UNITS = {
+    second: ['שנייה', 'שתי שניות', 'שניות'],
+    minute: ['דקה', 'שתי דקות', 'דקות'],
+    hour: ['שעה', 'שעתיים', 'שעות'],
+    day: ['יום', 'יומיים', 'ימים'],
+    week: ['שבוע', 'שבועיים', 'שבועות'],
+    month: ['חודש', 'חודשיים', 'חודשים'],
+    year: ['שנה', 'שנתיים', 'שנים']
+  };
+  function ago(t) {
+    if (/^just now$/i.test(t)) return 'עכשיו';
+    var m = /^(?:about )?(\d+|an?) (second|minute|hour|day|week|month|year)s? ago$/i.exec(t);
+    if (!m) return null;
+    var n = parseInt(m[1], 10) || 1, u = UNITS[m[2].toLowerCase()];
+    return 'לפני ' + (n === 1 ? u[0] : n === 2 ? u[1] : n + ' ' + u[2]);
+  }
+
   var ATTRS = ['placeholder', 'aria-label', 'title'];
 
   function fix(root) {
     var w = document.createTreeWalker(root, NodeFilter.SHOW_TEXT), n;
     while ((n = w.nextNode())) {
       var t = n.nodeValue.trim();
-      if (T[t] && !n.parentElement.closest('pre,code')) {
-        n.nodeValue = n.nodeValue.replace(t, T[t]);
+      var he = T[t] || ago(t);
+      if (he && !n.parentElement.closest('pre,code')) {
+        n.nodeValue = n.nodeValue.replace(t, he);
       }
     }
     var els = (root.querySelectorAll ? root : document).querySelectorAll('[placeholder],[aria-label],[title]');
