@@ -28,6 +28,10 @@
                 "icon": "home"
               },
               {
+                "title": "הורדת קדם",
+                "path": "today/download"
+              },
+              {
                 "title": "הגדרה ראשונית",
                 "path": "today/getting-started",
                 "icon": "sparkles"
@@ -418,6 +422,19 @@
           {
             "label": "כניסה לקדם",
             "href": "https://my.kedemapp.com"
+          }
+        ]
+      },
+      {
+        "header": "הורדת האפליקציה",
+        "items": [
+          {
+            "label": "App Store",
+            "href": "https://apps.apple.com/us/app/kedem/id6822554178"
+          },
+          {
+            "label": "בדיקה לאנדרואיד",
+            "href": "https://help.kedemapp.com/today/download"
           }
         ]
       },
