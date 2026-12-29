@@ -29,7 +29,8 @@
               },
               {
                 "title": "הורדת קדם",
-                "path": "today/download"
+                "path": "today/download",
+                "icon": "download"
               },
               {
                 "title": "הגדרה ראשונית",
