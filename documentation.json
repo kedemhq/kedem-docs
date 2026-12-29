@@ -84,7 +84,7 @@
                 "icon": "map-pin"
               },
               {
-                "title": "מצב שבת ויום כיפור",
+                "title": "שבת בקדם",
                 "path": "today/shabbat-mode",
                 "icon": "flame"
               },
@@ -434,7 +434,7 @@
           },
           {
             "label": "בדיקה לאנדרואיד",
-            "href": "https://help.kedemapp.com/today/download"
+            "href": "https://kedemapp.com/#android-test"
           }
         ]
       },
